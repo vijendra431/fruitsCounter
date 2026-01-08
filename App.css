@@ -1,0 +1,107 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+.app-container{
+  background-color: black;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media screen and  (max-width:576px){
+  .app-container{
+    background-color: green;
+    height: 100vh;
+    width: 100%;
+  }
+
+  .bananaImage{
+    height: 40vh;
+    width: 40%;
+  }
+
+  .mangoImage{
+    height: 40vh;
+    width: 40%;
+  }
+}
+.fruit-container{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.heading{
+  color:white;
+  font-family: Bree Serif;
+  text-decoration: underline;
+  text-align: center;
+  padding-bottom: 30px;
+  
+}
+.banana-contianer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bananaImage{
+  height: 300px;
+  width: 300px;
+  border-radius: 6px;
+  
+}
+.count{
+  color: red;
+  font-weight: bold;
+  
+}
+.eat-banana{
+  background-color: white;
+  padding: 5px;
+  border-radius: 6px;
+  margin: 6px;
+  box-shadow: 0px 4px 16px 0px #ffffff;
+  
+}
+.mango-contianer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mangoImage{
+  height: 300px;
+  width: 300px;
+  border-radius: 6px;
+  
+}
+.eat-mango{
+  background-color: white;
+  padding: 5px;
+  border-radius: 6px;
+  margin: 6px;
+  box-shadow: 0px 4px 16px 0px #ffffff;
+}
+
+
+.buttonBanana{
+  padding: 10px;
+  border-radius: 6px;
+  background-color: green;
+  color: white;
+  font-family: Bree Serif;
+  font-weight: bold;
+  border: none;
+}
+.buttonBanana{
+  padding: 10px;
+  border-radius: 6px;
+  background-color: green;
+  color: white;
+  font-family: Bree Serif;
+  font-weight: bold;
+  border: none;
+}
